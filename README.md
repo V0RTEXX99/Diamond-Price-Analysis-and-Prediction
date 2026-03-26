@@ -109,8 +109,7 @@ Models were evaluated using:
 
 1. Clone the repository:
    ```bash
-   git clone <your-repo-link>
-   cd <your-repo-folder>
+   git clone https://github.com/V0RTEXX99/Diamond-Price-Analysis-and-Prediction
    ```
 
 2. Install dependencies:
